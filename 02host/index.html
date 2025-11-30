@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- <link rel="stylesheet" href="Update_portfolio.css"> -->
+
+
+
+    <style>
+
+        *{
+    margin: 0;
+    padding: 0%;
+}
+
+
+body {
+    background-color: #1e1e1e;
+    font-family: sans-serif;
+    color: #a0a0a0;
+    line-height: 1.6;
+}
+
+.main_containt {
+    background-color: #2a2a2a;
+     border: 1.5px solid #4a4747;
+    border-radius: 16px;
+    padding: 40px;
+}
+
+
+
+.container {
+    display: grid;
+    max-width: 1200px;
+    grid-template-columns: 350px 1fr;
+    gap: 40px;
+    padding-top: 40px;
+    margin: auto;
+}
+
+/* Left side  */
+
+
+.sidebar {
+    height: 80vh;
+    background-color: #2a2a2a;
+    border: 1.5px solid #4a4747;
+    border-radius: 16px;
+    padding: 40px ;
+    position: sticky;
+    top: 40PX;
+}
+
+/* profile  */
+
+.profile {
+    padding-top: 15px;
+    text-align: center;
+}
+
+.profile img {
+    height: 120px;
+    width: 120px;
+    border-radius: 60px;
+    border: 1px solid #3a3a3a;
+}
+
+
+.profile h3 {
+    height: 1.5rem;
+    font-weight: 700px;
+    margin-top: 20px;
+    color: #e0e0e0;
+}
+
+.profile p {
+    background-color: #1e1e1e;
+    padding: 5px 15px;
+    color: #FFBF00;
+    border: 1px solid #3a3a3a;
+    font-size: 0.8rem;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+}
+
+
+
+/* contacts  */
+.contact {
+    margin-top: 30px;
+    border-top: 2px solid #3a3a3a;
+    padding-top: 25px;
+}
+
+.label {
+    font-weight: 500px;
+    font-size: 0.8rem;
+    color: #a0a0a0;
+}
+
+.value {
+    color: #e0e0e0;
+    text-decoration: none;
+}
+
+.email , .phone {
+    margin-bottom: 15px;
+}
+
+
+/* social  */
+
+.social {
+    margin-top: 30px;
+    border-top: 2px solid #3a3a3a;
+    padding-top: 25px;
+    text-align: center;
+
+}
+
+.social img {
+    height: 24px;
+    width: 24px;
+    margin-left: 5px;
+    filter: grayscale(1) invert(0.7);
+    transition: filter 0.3s ease;
+}
+
+.social img:hover {
+    filter: grayscale(0) invert(0);
+
+}
+
+
+/* Right side  */
+
+/* navigation */
+
+#navigation {
+    border-bottom: 2px solid #3a3a3a;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 19px;
+    color: #a0a0a0;
+    font-weight: 500;
+    transition: color 0.3s ease;
+   
+}
+
+.active, nav a:hover {
+    color: #fFBF00;
+}
+
+
+/* about me  */
+
+.heading {
+    color: #e0e0e0;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.line{
+    height: 3px;
+    width: 60px;
+    background-color: #FFBF00;
+    margin-bottom: 15px;
+}
+
+.contants {
+    text-align: justify;
+    color: #a0a0a0;
+}
+
+.contants {
+    margin-bottom: 25px;
+}
+
+
+/* skills  */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit , minmax(120px,1fr));
+    gap: 40px;
+}
+.item {
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #3a3a3a;
+    text-align: center;
+    background-color: #1e1e1e;
+    margin-top: 30px;
+    transition: transform 0.3s ease, box-shodow 0.3snease;
+}
+
+.item img {
+    height: 48px;
+    width: 48px;
+    filter: brightness(0) saturate(100%) invert(73%) sepia(31%) saturate(2741%) hue-rotate(6deg) brightness(103%) contrast(103%);
+    margin-bottom: 15px;
+}
+
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.item:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px 5px rgb(0, 0, 0, 0.3);
+}
+
+/* Education  */
+
+
+#education {
+    margin-top: 20px;
+}
+
+.edtech{
+    position: relative;
+}
+
+
+.year{
+    font-size: 0.9rem;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+
+.degree {
+    color: #e0e0e0;
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.college{
+    font-style: italic;
+    color: #a0a0a0;
+    margin-bottom: 5px;
+}
+
+.works{
+    color: #a0a0a0;
+}
+.edfirst, .edsec{
+    margin-top: 25px;
+    padding-left: 25px;
+    position: relative;
+}
+
+
+.gol {
+    height: 15px;
+    width: 15px;
+    border-radius: 500px;
+    border: 3px solid #FFBF00;
+    position: absolute;
+    top: 3px;
+    left: 0px;
+    z-index: 5;
+}
+
+
+.liner {
+    position: absolute;
+    /* width: 2px; */
+    top: 0px;
+    bottom: 0px;
+    border: 2px solid #3a3a3a;
+    left: 8px;
+}
+
+
+/* Portfolio */
+
+#portfolio{
+    margin-top: 20px;
+}
+
+.project-container{
+    margin-top: 30PX;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+
+.project {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    border: 1px solid #3a3a3a;
+    overflow: hidden;
+    transition: tranform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px  0px 10px 5px rgba(0,0,0,0.3);
+}
+
+.project img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    
+}
+
+.card{
+    padding: 20px;
+
+}
+
+.card h3{
+    color: #e0e0e0;
+    margin-bottom: 10px;
+}
+
+.card p{
+color: #a0a0a0;
+line-height: 1.6;
+margin-bottom: 15px;
+}
+
+.card span{
+    color: #fFBF00;
+    padding: 4px 8px;
+    border-radius: 5px;
+    font-size: 0.7rem;
+    margin-right: 8px;
+    background-color: #4a4747;
+    font-size: 1.1rem;
+    
+}
+
+
+
+@media screen and (max-width:1200px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .sidebar {
+        position: static;
+        height: auto;
+    }
+}
+
+@media screen and (max-width:750px){
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    #navigation nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .sidebar {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+    }
+}
+
+    </style>
+
+
+</head>
+<body>
+    
+    
+<div class="container">
+
+    <div class="sidebar">
+
+<!-- profile  -->
+ <div class="profile">
+    <img src="Update_portfolio11 photo.jpeg" alt="">
+    <h3>Niraj Roy</h3>
+    <p>Er Student</p>
+ </div>
+
+
+<!-- contact -->
+<div class="contact">
+    <div class="email">
+        <h3 class="label">Email</h3>
+        <a href="mailto:nirajkumarmandal095gmail.com" class="value">nirajkumarmandal095gmail.com</a>
+    </div>
+    <div class="phone">
+        <h3 class="label">Phone</h3>
+        <a href="tel:9896534716" class="value">9896534716,</a>
+        <a href="tel:8877538408" class="value">8877538408</a>
+    </div>
+    <div class="location">
+        <h3 class="label">Location</h3>
+        <p class="value">Supaul Bihar</p>
+    </div>
+</div>
+
+<!--social -->
+<div class="social">
+    <a href="https://www.instagram.com/roy.niraj_108?igsh=MXNkazgwcWR5dzAwOA==" target="_blank" ><img src="https://simpleicons.org/icons/x.svg" alt=""></a>
+    <a href="https://www.linkedin.com/in/niraj-kumar-mandal-2129b7380?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" ><img src="https://simpleicons.org/icons/instagram.svg" alt=""></a>
+    <a href="https://www.facebook.com/share/16w22RFLZU/" target="_blank" ><img src="https://simpleicons.org/icons/facebook.svg"  alt="" ></a>
+</div>
+
+    </div>
+
+<!-- Right side  -->
+
+    <div class="main_containt">
+
+        <!-- navigation  -->
+
+
+         <div id="navigation">
+            <nav>
+                <a href="#about" class="active">About </a>
+                <a href="#skills">Skills</a>
+                <a href="#education">education</a>
+                <a href="#portfolio">Portfolio</a>
+            </nav>
+         </div>
+
+        <!-- about me  -->
+         <div id="about">
+            <h2 class="heading" >About Me</h2>
+            <div class="line"></div>
+            <p class="contants">I am Niaj Kumar. I am student of BCA in Marwari college Bhagalpur and Learn many languages just liek C, C++, jave, java script HTML and CSS etc </p>
+         </div>
+
+        <!-- skills  -->
+         <div id="skills">
+            <h2 class="heading">My Skills</h2>
+            <div class="line"></div>
+            <div class="grid-container">
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/html5.svg" alt="">
+                    <h3>HTML5</h3>
+                </div>
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/css.svg" alt="">
+                    <h3>CSS3</h3>
+                </div>
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/javascript.svg" alt="">
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/react.svg" alt="">
+                    <h3>React</h3>
+                </div>
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/git.svg" alt="">
+                    <h3>Git & Github</h3>
+                </div>
+                <div class="item">
+                    <img src="https://simpleicons.org/icons/typescript.svg" alt="">
+                    <h3>TypeScript</h3>
+                </div>
+
+            </div>
+
+         </div>
+
+        <!-- education -->
+         <div id="education">
+            <h3 class="heading">Education</h3>
+            <div class="line"></div>
+            <div class="edtech">
+                <div class="edfirst">
+                    <div class="year">2024-27</div>
+                    <h3 class="degree">Bechlor of Computer Application</h3>
+                    <p class="college">Marwari college Bhagalpur</p>
+                    <p class="works">Study in BCA</p>
+                    <div class="gol"></div>
+                </div>
+
+                <div class="edsec">
+                    <p class="next">Next Plane</p>
+                    <div class="year">2024-27 </div>
+                    <h3 class="degree">Bechlor of Computer Application</h3>
+                    <p class="college">Marwari college Bhagalpur</p>
+                    <p class="works">Study in BCA</p>
+                    <div class="gol"></div>
+
+                </div>
+
+                <div class="liner"></div>
+            </div>
+            
+         </div>
+
+
+        <!-- portfolio -->
+         
+         <div id="portfolio">
+            <h3 class="heading">Portfolio</h3>
+            <div class="line"></div>
+            <div class="project-container">
+                
+                <div class="project">
+                    <img src="https://thumbs.dreamstime.com/z/laptop-displays-loading-screen-digital-interface-hand-touches-interacting-data-represents-business-technology-383437163.jpg?ct=jpeg" alt="">
+                    <div class="card">
+                    <h3>E-Commerce Websige</h3>
+                    <p>A fully reponsive online store built with modern desingn promciple.</p>
+                    <span>HTML</span> <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="project">
+                    <img src="https://thumbs.dreamstime.com/z/laptop-displays-loading-screen-digital-interface-hand-touches-interacting-data-represents-business-technology-383437163.jpg?ct=jpeg" alt="">
+                    <div class="card">
+                    <h3>Business Landing Page</h3>
+                    <p>A sleek, single page sito for a corporate slient to generte loads.</p>
+                    <span>HTML</span><span>CSS</span> <span>Flaxbox</span>
+                    </div>
+                </div>
+
+                <div class="project">
+                    <img src="https://media.istockphoto.com/id/1127293327/photo/office-tabletop-online-shopresponsive-design-website.jpg?s=612x612&w=0&k=20&c=RYPVS6HdwflFP0rSwaYqkHV_zV9HAGfCQIPamjPpbqw=" alt="">
+                    <div class="card">
+                    <h3>Analytics Dashboard UI</h3>
+                    <p>A data visualization dashboard UI created with CSS and Grid.</p>
+                    <span>Grid UI/UX</span><span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="project">
+                    <img src="https://media.istockphoto.com/id/1249219777/photo/shopping-online-concept-parcel-or-paper-cartons-with-a-shopping-cart-logo-in-a-trolley-on-a.jpg?s=2048x2048&w=is&k=20&c=RjYs5hYBJddTuiIhHokANVdvVfh89yl1YRCIxheJkzw=" alt="">
+                    <div class="card">
+                    <h3>Prosonal Blog Theme</h3>
+                    <p>A clean content focused blog theme designed for readability.</p>
+                    <span>HTML</span><span>CSS</span>
+                    </div>
+                </div>
+
+            </div>
+            
+         </div>
+
+    </div>
+
+</div>
+
+    
+</body>
